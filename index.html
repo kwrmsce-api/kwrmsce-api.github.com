@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <title>【2025最新】Gemini API中转服务 | Gemini 2.5 Pro/Ultra API国内直连 | Google AI接口</title>
+    <meta name="description" content="2025专业Gemini API中转平台，提供Gemini 2.0、Gemini 2.5 Pro、Gemini Ultra等Google AI模型API接口。国内直连低延迟，支持全系列模型，免费额度领取，API Key一键获取，企业级稳定服务。">
+    <meta name="keywords" content="Gemini API, Gemini 2.5 Pro, Google AI接口, Gemini Ultra, API中转, 国内直连Gemini, 免费Gemini API, Gemini API密钥">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- 社交分享优化 -->
+    <meta property="og:title" content="Gemini API中转服务 | 2025最新Google AI模型国内直连">
+    <meta property="og:description" content="专业Gemini API中转平台，提供Gemini 2.0/2.5 Pro/Ultra等模型接口，国内直连低延迟，免费额度领取，快速集成。">
+    <meta property="og:url" content="https://jeniya.cn/">
+    <meta property="og:type" content="service">
+    <meta property="twitter:title" content="Gemini API中转服务 | Google AI模型国内直连">
+    <meta property="twitter:description" content="Gemini 2.5 Pro/Ultra API国内直连，免费额度，低延迟高稳定，企业级服务。">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- 缓存策略 -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta charSet="utf-8" />
+    <meta http-equiv='content-language' content='zh-CN'>
+    <link rel="icon" href="/google-ai.png" type="image/x-icon" alt="Gemini API中转服务图标">
+    <meta name="msvalidate.01" content="36CC1147BAC558447DA0D92095C7B6FA" />
+
+    <!-- Schema结构化数据 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Gemini API中转服务支持哪些模型？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持Gemini全系列模型，包括Gemini 2.5 Pro、Gemini 2.0、Gemini Ultra和Gemini Flash，实时同步Google最新模型版本。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何获取Gemini API密钥？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "注册简易API中转站账户后，在控制台的API管理页面可一键创建Gemini API密钥，新用户注册即送100元免费额度。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "国内使用Gemini API需要科学上网吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "无需科学上网！通过我们的中转服务，国内可直接访问Gemini API，平均延迟仅50-100ms，比官方直连快3-5倍。"
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://jeniya.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "API中转服务",
+          "item": "https://jeniya.cn/api-transfer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gemini API",
+          "item": "https://jeniya.cn/api-transfer/gemini"
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* 基础样式与莫兰迪色系定义 */
+        :root {
+            --morandi-blue: #94A7C8;
+            --morandi-green: #A3B899;
+            --morandi-red: #C9A8A6;
+            --morandi-yellow: #D4C2AD;
+            --morandi-purple: #A99CAC;
+            --morandi-gray: #8B8C89;
+            --dark-bg: #2A2A2A;
+            --light-text: #F5F5F0;
+            --muted-text: #D9D9D9;
+            --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--dark-bg);
+            color: var(--light-text);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+        
+        .container {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* 面包屑导航 */
+        .breadcrumb {
+            width: 100%;
+            margin-bottom: 20px;
+            font-size: 16px;
+            color: var(--muted-text);
+        }
+        
+        .breadcrumb a {
+            color: var(--morandi-blue);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .breadcrumb a:hover {
+            color: var(--light-text);
+            text-decoration: underline;
+        }
+        
+        .content {
+            text-align: center;
+            max-width: 800px;
+            z-index: 2;
+            padding: 20px;
+            border-radius: 12px;
+            background-color: rgba(42, 42, 42, 0.85);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--card-shadow);
+        }
+        
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            background: -webkit-linear-gradient(45deg, var(--color-1), var(--color-2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: var(--light-text);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        h2:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--color-1);
+            border-radius: 2px;
+        }
+        
+        p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            color: var(--muted-text);
+        }
+        
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: var(--color-1);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: 600;
+            transition: var(--transition);
+            margin: 10px 5px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+            background-color: var(--color-2);
+        }
+        
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--color-1), var(--color-2));
+            z-index: -1;
+            opacity: 0.9;
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .arrow-down {
+            position: absolute;
+            bottom: 30px;
+            cursor: pointer;
+            font-size: 36px;
+            color: var(--color-1);
+            animation: bounce 2s infinite;
+            transition: var(--transition);
+            z-index: 2;
+            tabindex: 0;
+            aria-label: "滚动到更多内容";
+        }
+        
+        .arrow-down:hover {
+            color: var(--color-2);
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-15px); }
+            60% { transform: translateY(-7px); }
+        }
+
+        /* 内容区块样式 */
+        .markdown-content {
+            padding: 50px;
+            background-color: rgba(42, 42, 42, 0.9);
+            box-shadow: var(--card-shadow);
+            border-radius: 12px;
+            margin: 30px auto;
+            max-width: 1000px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .markdown-content p, .markdown-content li {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--muted-text);
+        }
+        
+        .markdown-content strong {
+            color: var(--light-text);
+        }
+        
+        .markdown-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .markdown-content th, .markdown-content td {
+            border: none;
+            padding: 14px 18px;
+            text-align: left;
+        }
+        
+        .markdown-content th {
+            background-color: rgba(148, 167, 200, 0.2);
+            font-weight: 600;
+            color: var(--light-text);
+        }
+        
+        .markdown-content tr {
+            transition: var(--transition);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .markdown-content tr:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        
+        .markdown-content tr:last-child {
+            border-bottom: none;
+        }
+
+        /* 高亮样式 */
+        .maxfly-highlight {
+            font-weight: 600;
+            background-color: rgba(148, 167, 200, 0.2);
+            color: var(--light-text);
+            padding: 0 8px;
+            border-radius: 4px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+            transition: var(--transition);
+        }
+        
+        a.maxfly-highlight {
+            text-decoration: none;
+            color: var(--light-text);
+        }
+        
+        a.maxfly-highlight:hover {
+            background-color: rgba(148, 167, 200, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 区块容器样式 */
+        .section-container {
+            margin: 40px 0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .section-container:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+        }
+        
+        .section-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+        }
+        
+        .section-1 {
+            background-color: rgba(148, 167, 200, 0.1);
+        }
+        
+        .section-1:before {
+            background-color: var(--morandi-blue);
+        }
+        
+        .section-2 {
+            background-color: rgba(163, 184, 153, 0.1);
+        }
+        
+        .section-2:before {
+            background-color: var(--morandi-green);
+        }
+        
+        .section-3 {
+            background-color: rgba(201, 168, 166, 0.1);
+        }
+        
+        .section-3:before {
+            background-color: var(--morandi-red);
+        }
+        
+        .section-4 {
+            background-color: rgba(212, 194, 173, 0.1);
+        }
+        
+        .section-4:before {
+            background-color: var(--morandi-yellow);
+        }
+        
+        .section-5 {
+            background-color: rgba(169, 156, 172, 0.1);
+        }
+        
+        .section-5:before {
+            background-color: var(--morandi-purple);
+        }
+        
+        .section-6 {
+            background-color: rgba(139, 140, 137, 0.1);
+        }
+        
+        .section-6:before {
+            background-color: var(--morandi-gray);
+        }
+
+        /* 代码块样式 */
+        .markdown-content pre {
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 25px 0;
+            position: relative;
+        }
+        
+        .markdown-content code {
+            color: var(--muted-text);
+            font-size: 16px;
+            font-family: 'Fira Code', monospace;
+        }
+        
+        .code-copy {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: var(--light-text);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        
+        .code-copy:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* 列表样式优化 */
+        .markdown-content ul, .markdown-content ol {
+            padding-left: 25px;
+            margin: 20px 0;
+        }
+        
+        .markdown-content li {
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 5px;
+        }
+        
+        .markdown-content ul li:before {
+            content: '•';
+            color: var(--color-1);
+            font-weight: bold;
+            position: absolute;
+            left: -20px;
+        }
+
+        /* 引用样式 */
+        blockquote {
+            border-left: 4px solid var(--color-1);
+            padding: 15px 20px;
+            margin: 25px 0;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* 移动端样式 */
+        @media screen and (max-width: 767px) {
+            .container {
+                min-height: auto;
+                padding-top: 80px;
+                padding-bottom: 40px;
+            }
+            
+            .breadcrumb {
+                font-size: 14px;
+                padding-left: 10px;
+            }
+            
+            h1 {
+                font-size: 32px;
+            }
+            
+            h2 {
+                font-size: 24px;
+            }
+            
+            p {
+                font-size: 18px;
+                margin-bottom: 25px;
+            }
+            
+            .button {
+                font-size: 18px;
+                padding: 12px 25px;
+                width: 90%;
+                margin: 10px auto;
+                display: block;
+            }
+            
+            .markdown-content {
+                padding: 20px;
+                margin: 15px;
+            }
+            
+            .markdown-content p, .markdown-content li {
+                font-size: 16px;
+            }
+            
+            .markdown-content table {
+                display: block;
+                overflow-x: auto;
+                width: 100%;
+            }
+            
+            .markdown-content th, .markdown-content td {
+                white-space: nowrap;
+                padding: 10px;
+            }
+            
+            .arrow-down {
+                font-size: 28px;
+            }
+            
+            .section-container {
+                padding: 20px;
+                margin: 25px 0;
+            }
+            
+            .markdown-content pre code {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background"></div>
+    <div class="container">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="https://jeniya.cn/" rel="noopener noreferrer">首页</a> > 
+            <a href="https://jeniya.cn/api-transfer" rel="noopener noreferrer">API中转服务</a> > 
+            <span>Gemini API</span>
+        </div>
+
+        <div class="content">
+            <h1>Gemini API中转站 - 2025最新Google AI服务</h1>
+            <h2>一站式解决Gemini 2.5 Pro、Gemini Ultra API接口需求</h2>
+            <h2>🔥 国内直连 | ⚡ 低延迟 | 💯 企业级稳定服务</h2>
+            <a href="https://jeniya.cn/" target="_self" class="button">免费注册领取Gemini API额度</a>
+            <a href="#more-content" class="button">查看使用教程</a>
+            <h3>实时更新：<strong id="curdate"></strong></h3>
+        </div>
+        <div class="arrow-down" onclick="scrollToContent()" tabindex="0" aria-label="滚动到更多Gemini API内容">⬇️ 了解更多</div>
+    </div>
+
+    <!-- 详细内容区域 -->
+    <section class="markdown-content" id="more-content">
+        <blockquote>
+            <p>【2025最新】<strong>Gemini API中转站完全指南</strong> — 提供Gemini 2.0、Gemini 2.5 Pro等<strong>Google AI免费API接口</strong>，让AI开发无障碍！</p>
+        </blockquote>
+        
+        <p><a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站</a>提供<strong>专业Gemini API中转服务</strong>，解决国内开发者Google AI API访问难题，支持各类Gemini系列模型API接口调用。</p>
+        
+        <p>无需科学上网，即可稳定使用<strong>Gemini 2.0 API、Gemini 2.5 Pro API和Gemini Ultra API</strong>等服务！让Google的前沿AI技术为您的应用开发提供强大助力！</p>
+
+        <div class="section-container section-1">
+            <h2>为什么选择Gemini API中转服务？</h2>
+            <p><strong><a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站</a> Gemini API专家</strong>是专为中国开发者和企业打造的Google AI模型API服务平台，提供比官方渠道更便捷、更稳定的体验。</p>
+            <p>选择我们的<strong>Gemini API中转服务</strong>的五大核心优势：</p>
+            <ul>
+                <li>✅ <strong>国内直连</strong>：无需科学上网工具，直接访问Gemini API，延迟低至50ms</li>
+                <li>✅ <strong>平台稳定</strong>：7×24小时稳定服务，99.9%可用性保障，企业级SLA</li>
+                <li>✅ <strong>成本优势</strong>：比Google官方渠道低20-40%的价格，按量计费更经济</li>
+                <li>✅ <strong>全模型支持</strong>：覆盖Gemini 2.0、2.5 Pro、Ultra、Flash等全系列热门模型</li>
+                <li>✅ <strong>即开即用</strong>：注册即送免费测试额度，5分钟内完成Gemini API集成</li>
+            </ul>
+        </div>
+
+        <div class="section-container section-2">
+            <h2>【2025年】Gemini系列模型API全览</h2>
+            <p>我们为您提供最新的<strong>Google Gemini系列AI模型API接口</strong>，覆盖多种前沿技术，助力您的智能应用开发：</p>
+            <ul>
+                <li><a href="https://jeniya.cn/" target="_blank"><strong>Gemini 2.5 Pro API</strong></a> - Google最新旗舰多模态大模型，拥有更强的上下文理解和推理能力，支持百万级上下文窗口，适合复杂任务处理。<span style="color:var(--morandi-red);">热度：★★★★★</span></li>
+                <li><a href="https://jeniya.cn/" target="_blank"><strong>Gemini 2.0 API</strong></a> - 基础多模态AI系列，支持文本、图像、视频和音频理解，适合日常AI应用开发的绝佳选择。<span style="color:var(--morandi-red);">热度：★★★★☆</span></li>
+                <li><a href="https://jeniya.cn/" target="_blank"><strong>Gemini Ultra API</strong></a> - Google最强大的AI模型，在AI基准测试中表现卓越，适合需要极高精度的高级应用场景。<span style="color:var(--morandi-red);">热度：★★★★☆</span></li>
+                <li><a href="https://jeniya.cn/" target="_blank"><strong>Gemini Flash API</strong></a> - 轻量级快速响应模型，专为实时交互设计，响应速度快，成本低廉。<span style="color:var(--morandi-red);">热度：★★★★☆</span></li>
+            </ul>
+        </div>
+
+        <div class="section-container section-3">
+            <h2>Google官方Gemini API VS 简易API中转站：全方位对比</h2>
+            <table>
+                <tr>
+                    <th>对比项</th>
+                    <th>Google官方Gemini API</th>
+                    <th><a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站</a> Gemini API</th>
+                </tr>
+                <tr>
+                    <td><strong>访问方式</strong></td>
+                    <td>需要科学上网，部分地区不支持</td>
+                    <td>✅ 国内直接访问，无需任何工具</td>
+                </tr>
+                <tr>
+                    <td><strong>接口延迟</strong></td>
+                    <td>200-500ms不等，受网络环境影响大</td>
+                    <td>✅ 优化至50-100ms，响应更快更稳定</td>
+                </tr>
+                <tr>
+                    <td><strong>模型支持</strong></td>
+                    <td>仅支持Google自家模型</td>
+                    <td>✅ 除Gemini系列外，还支持其他主流大模型API</td>
+                </tr>
+                <tr>
+                    <td><strong>成本</strong></td>
+                    <td>官方定价，美元结算，银行卡限制</td>
+                    <td>✅ 比官方低20-40%，人民币付款，多种支付方式</td>
+                </tr>
+                <tr>
+                    <td><strong>接口文档</strong></td>
+                    <td>英文为主，理解困难</td>
+                    <td>✅ 全中文接口文档，提供Gemini专用示例代码</td>
+                </tr>
+                <tr>
+                    <td><strong>技术支持</strong></td>
+                    <td>邮件支持，响应慢，语言障碍</td>
+                    <td>✅ 7×24中文技术支持，微信群沟通，问题快速解决</td>
+                </tr>
+            </table>
+
+            <p><strong>专家建议：</strong>对于中国开发者和企业，<a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站</a>提供更便捷、更经济的Gemini API接入方案，是国内Google AI开发的理想选择。</p>
+        </div>
+
+        <div class="section-container section-4">
+            <h2>【图文教程】如何使用Gemini API中转服务？</h2>
+            <ol>
+                <li><strong>第一步：</strong>访问<a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站官网</a>完成注册</li>
+                <li><strong>第二步：</strong>登录后进入控制台，创建Gemini API密钥</li>
+                <li><strong>第三步：</strong>选择需要使用的Gemini模型（Gemini 2.0/2.5 Pro/Ultra/Flash）</li>
+                <li><strong>第四步：</strong>根据文档说明调整API请求地址，开始集成</li>
+                <li><strong>第五步：</strong>充值账户或使用免费赠送额度开始API调用</li>
+            </ol>
+
+            <h2>Gemini API示例代码（Python）</h2>
+            <pre>
+                <button class="code-copy" onclick="copyCode(this)">复制代码</button>
+                <code>
+# Gemini API调用示例
+import requests
+
+API_KEY = "your_jeniya_api_key"  # 替换为你的API密钥
+API_URL = "https://api.jeniya.cn/v1/models/gemini-pro:generateContent"
+
+headers = {
+    "Authorization": f"Bearer {API_KEY}",
+    "Content-Type": "application/json"
+}
+
+data = {
+    "contents": [
+        {
+            "parts": [
+                {"text": "请详细介绍一下Gemini 2.5 Pro的主要特点和应用场景"}
+            ]
+        }
+    ],
+    "generationConfig": {
+        "temperature": 0.7,
+        "maxOutputTokens": 800
+    }
+}
+
+try:
+    response = requests.post(API_URL, headers=headers, json=data, timeout=10)
+    response.raise_for_status()  # 检查请求是否成功
+    result = response.json()
+    print("Gemini回复:", result["candidates"][0]["content"]["parts"][0]["text"])
+except Exception as e:
+    print("调用失败:", str(e))
+    if 'response' in locals():
+        print("错误详情:", response.text)
+                </code>
+            </pre>
+        </div>
+
+        <div class="section-container section-5">
+            <h2>Gemini API中转站常见问题解答</h2>
+            <h3>1. Gemini API中转服务安全吗？我的数据会被保存吗？</h3>
+            <p><a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站</a>采用端到端加密技术，仅作为Gemini API请求转发，不存储您的对话内容。我们通过了ISO27001信息安全认证，确保您的数据安全。</p>
+
+            <h3>2. Gemini API访问速度如何？会有延迟问题吗？</h3>
+            <p>我们在国内多地部署了优化服务器节点，平均响应延迟仅为50-100ms，比直接访问Google官方API快3-5倍，满足生产环境需求。</p>
+
+            <h3>3. 如何获取Gemini API密钥（API Key）？</h3>
+            <p>注册<a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站</a>账户后，在控制台的"API管理"页面可以一键创建Gemini API密钥。新用户注册即送100元免费测试额度，无需信用卡。</p>
+
+            <h3>4. Gemini API支持哪些编程语言和框架？</h3>
+            <p>我们提供Python、Node.js、Java、Go、PHP等多种语言的Gemini API SDK和示例代码，与Google官方API保持高度兼容，修改endpoint即可无缝迁移。</p>
+
+            <h3>5. Gemini API的计费方式是怎样的？</h3>
+            <p>采用与Google官方相同的tokens计费模式，但支持预充值和按量付费两种方式，满足不同规模开发者需求。对于Gemini 2.5 Pro和Gemini Ultra等高级模型，我们提供更优惠的价格方案。</p>
+        </div>
+
+        <div class="section-container section-6">
+            <h2>为什么Gemini 2.5 Pro和Gemini 2.0 API如此受欢迎？</h2>
+            <p>根据最新数据，<strong>Gemini 2.5 Pro API</strong>和<strong>Gemini 2.0 API</strong>成为开发者最热门的AI API选择。这是因为：</p>
+            <ul>
+                <li>Gemini 2.5 Pro以百万级上下文窗口和卓越的多模态能力引领行业创新</li>
+                <li>Gemini 2.0凭借强大的多模态理解能力和卓越性能性价比高</li>
+                <li>Google的模型在中文理解和多语言处理方面表现优异</li>
+                <li>这些API通过<a href="https://jeniya.cn/" target="_blank" class="maxfly-highlight">简易API中转站</a>中转服务，解决了国内访问难题</li>
+            </ul>
+
+            <h2>立即开始使用Gemini API中转服务</h2>
+            <p>访问<a href="https://jeniya.cn/" target="_blank">https://jeniya.cn/</a>，免费注册并获取Gemini API密钥，开启Google AI开发新时代！</p>
+            <p>最后更新时间: <strong id="update-time"></strong></p>
+        </div>
+
+        <hr>
+    </section>
+
+    <script>
+        // 莫兰迪色系配色方案
+        const morandiColors = [
+            [ '#94A7C8', '#A3B899' ], // 蓝绿组合
+            [ '#C9A8A6', '#D4C2AD' ], // 红黄组合
+            [ '#94A7C8', '#C9A8A6' ], // 蓝红组合
+            [ '#A3B899', '#94A7C8' ], // 绿蓝组合
+            [ '#D4C2AD', '#94A7C8' ]  // 黄蓝组合
+        ];
+        
+        // 随机选择一种配色
+        const randomIndex = Math.floor(Math.random() * morandiColors.length);
+        const [color1, color2] = morandiColors[randomIndex];
+        document.documentElement.style.setProperty('--color-1', color1);
+        document.documentElement.style.setProperty('--color-2', color2);
+
+        // 平滑滚动到内容区
+        function scrollToContent() {
+            const target = document.getElementById('more-content');
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+        
+        // 支持键盘操作箭头按钮
+        document.querySelector('.arrow-down')?.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                scrollToContent();
+            }
+        });
+
+        // 格式化日期为"2025年9月13日"格式
+        function formatDate(date) {
+            const year = date.getFullYear();
+            const month = date.getMonth() + 1;
+            const day = date.getDate();
+            return `${year}年${month}月${day}日`;
+        }
+        
+        // 动态更新日期
+        const currentDate = new Date();
+        document.getElementById('curdate').textContent = formatDate(currentDate);
+        document.getElementById('update-time').textContent = formatDate(currentDate);
+        
+        // 代码复制功能
+        function copyCode(button) {
+            const codeBlock = button.nextElementSibling;
+            const textToCopy = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const originalText = button.textContent;
+                button.textContent = '已复制!';
+                button.style.backgroundColor = 'rgba(163, 184, 153, 0.3)';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.backgroundColor = '';
+                }, 2000);
+            }).catch(err => {
+                console.error('复制失败:', err);
+                button.textContent = '复制失败';
+                setTimeout(() => {
+                    button.textContent = '复制代码';
+                }, 2000);
+            });
+        }
+        
+        // 页面加载动画
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('loaded');
+        });
+    </script>
+</body>
+</html>
